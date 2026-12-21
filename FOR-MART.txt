@@ -1,0 +1,34 @@
+BUILD MY SALES FLOOR - UPDATE 21 DEC 2026 (9 ARTICLES)
+
+UPLOAD (to the site root, keeping the folders exactly as they are):
+  /blog/index.html   (Guides page, lists all 9 articles)
+  /blog/build-an-offshore-sales-team/index.html
+  /blog/cost-to-build-a-sales-team/index.html
+  /blog/get-clients-for-a-software-development-company/index.html
+  /blog/turn-leads-into-booked-sales-calls/index.html
+  /blog/sales-team-for-seo-and-marketing-agencies/index.html
+  /blog/outsourced-sales-team-vs-in-house/index.html
+  /blog/sdr-vs-closer-sales-team-structure/index.html
+  /blog/first-sales-hires-for-a-service-business/index.html
+  /blog/how-many-sales-appointments-do-i-need/index.html
+  /sitemap.xml       (now lists the homepage, /blog/ and all 9 articles)
+
+HOMEPAGE (/index.html): the only changes are a "Guides" link in the footer and a link
+in the cost FAQ. Either copy those two edits into the live file, or upload this file
+and re-enter the live CONFIG values (whatsappNumber, formEndpoint, ga4Id).
+
+AFTER UPLOADING:
+  1. Open every new URL on mobile and desktop and check the images load.
+  2. Search Console: resubmit sitemap.xml, then URL Inspection -> Request indexing for each article.
+  3. IndexNow: visit the ping link in INDEXNOW-KEY.md once per new URL (change the url= value).
+  4. Rich Results Test on one article (Article, FAQ and Breadcrumb data should validate).
+
+VIDEOS IN ARTICLES:
+  Every article embeds the Amaze keynote (YouTube ID s7qoJ_coLA8) and lists 2-3 related videos
+  as bit.ly links from the AI Concierge registry. When convenient, replace each bit.ly link with
+  the full youtube.com/watch?v=... address (same place in each article's "More from Dami on YouTube" list).
+
+21 DEC (2nd update): LinkedIn, Instagram and clienteleboosters.com.au links added to the article
+author boxes and footers, and to the structured data on every page. The homepage footer also
+gained LinkedIn and Instagram links. If you're editing the live homepage instead of replacing it,
+copy the footer line and the JSON-LD block from this index.html.
