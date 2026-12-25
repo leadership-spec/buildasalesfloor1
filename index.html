@@ -347,11 +347,24 @@ section{padding:110px 0}
 
 /* nav */
 .nav{position:sticky;top:0;z-index:50;background:rgba(245,241,234,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
-.brand{font-family:var(--serif);font-size:1.25rem;text-decoration:none;font-weight:600}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{font-family:var(--serif);font-size:1.25rem;text-decoration:none;font-weight:600;white-space:nowrap}
 .brand small{font-family:var(--sans);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-left:10px;font-weight:500}
+.nav-end{display:flex;align-items:center;gap:20px;flex:none}
+.nav-link{font-family:var(--sans);font-weight:600;font-size:.95rem;color:var(--ink);text-decoration:none;letter-spacing:.01em;padding:10px 2px;white-space:nowrap}
+.nav-link:hover,.nav-link:focus-visible{color:var(--accent)}
 .nav .btn{padding:10px 18px;font-size:.9rem}
-@media(max-width:640px){.brand small{display:none}}
+@media(max-width:640px){
+  .brand small{display:none}
+  .nav .wrap{gap:12px}
+  .nav-end{gap:14px}
+  .nav-link{font-size:.92rem}
+}
+@media(max-width:380px){
+  .nav .wrap{padding:0 16px}
+  .brand{font-size:1.1rem}
+  .nav .btn{padding:9px 14px}
+}
 
 /* hero */
 .hero{padding:80px 0 100px;position:relative;overflow:hidden}
@@ -574,7 +587,10 @@ footer a{color:#C9CDD5}
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="/">Dami Okedara <small>Sales Team Accelerator</small></a>
-    <a class="btn btn-primary" href="#apply" data-track="cta_consultation" data-location="nav">Apply</a>
+    <nav class="nav-end" aria-label="Primary">
+      <a class="nav-link" href="/blog/">Guides</a>
+      <a class="btn btn-primary" href="#apply" data-track="cta_consultation" data-location="nav">Apply</a>
+    </nav>
   </div>
 </header>
 
